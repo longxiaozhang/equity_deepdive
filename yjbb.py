@@ -15,7 +15,7 @@ def save_stock_yjbb_em_to_excel(dates=None):
         dates = ["20250930"]
     
     # Create Excel file with multiple sheets
-    filename = f"stock_yjbb_em_multiple_dates_{datetime.now().strftime('%Y%m%d_%H%M%S')}.xlsx"
+    filename = f"stock_yjbb_em_multiple_dates_{datetime.now().strftime('%Y%m%d')}.xlsx"
     
     with pd.ExcelWriter(filename, engine='openpyxl') as writer:
         all_data = []
